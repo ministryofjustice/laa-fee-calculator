@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "597c2d20b671d066fe1fcd74721f877c8162e3370e723165145768b17ad93b4d"
+            "sha256": "4f7708faf1c6b6e073a0253562d3c6d62d878240f0a8a14b153fc6c678590768"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -34,11 +34,11 @@
         },
         "certifi": {
             "hashes": [
-                "sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd",
-                "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+                "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+                "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
             ],
             "markers": "python_version >= '3.7'",
-            "version": "==2026.10.23"
+            "version": "==2026.11.20"
         },
         "charset-normalizer": {
             "hashes": [
@@ -545,12 +545,12 @@
         },
         "sentry-sdk": {
             "hashes": [
-                "sha256:40b205af015649df3ec9986e057ce24ce85956bee3fb75efa72c93aa7036bdff",
-                "sha256:dd91d75aacaef636006b579ac3ddb2fdbc9dce35f00f4b353b6b1b110c6b256a"
+                "sha256:22cfcdb11b494e8efa82a48edd655afdf99179df37f2ed37f18846b938455c36",
+                "sha256:daa5f0baa931dfd8c4d6844b4992764683a1abdcbad968c76703c34f0e244f13"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.6'",
-            "version": "==2.74.0"
+            "markers": "python_version >= '3.7'",
+            "version": "==3.0.0"
         },
         "six": {
             "hashes": [
