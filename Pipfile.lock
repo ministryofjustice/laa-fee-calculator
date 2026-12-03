@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "4f7708faf1c6b6e073a0253562d3c6d62d878240f0a8a14b153fc6c678590768"
+            "sha256": "840365d668139247e587f686485e68bba0bdba744bc6e98d4c9b3465350197f7"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -265,12 +265,12 @@
         },
         "drf-nested-routers": {
             "hashes": [
-                "sha256:3d5ffad87b110c9d58ee0c688cf540a7fa4ccbf1080b2d318a5e2cf634322d96",
-                "sha256:bb02f4fea712f7f0fc649fc1399718e458a06387fdb2fb161cc9aeaad314f4ef"
+                "sha256:61ad8dccc2247a336696901d04d1097bdd07f591d48c3a9f078e99511c8db6ea",
+                "sha256:ef28fef2d84d875ba74649c2292b3e327e5ad1b2db5d3449f657df5111d8a6c9"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==0.95.3"
+            "version": "==0.96.0"
         },
         "drf-spectacular": {
             "hashes": [
